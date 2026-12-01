@@ -49,7 +49,7 @@ jobs:
           fi
       - name: Checkout the release
         if: steps.preflight.outputs.ready == 'true'
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@v7
         with:
           ref: refs/tags/${{ inputs.tag || github.ref_name }}
           persist-credentials: false
